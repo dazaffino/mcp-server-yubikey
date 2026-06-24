@@ -4,7 +4,7 @@
   "description": "MCP server that exposes YubiKey management tools to AI agents via the ykman CLI.",
   "type": "module",
   "bin": {
-    "mcp-server-yubikey": "./dist/index.js"
+    "mcp-server-yubikey": "dist/index.js"
   },
   "files": [
     "dist"
@@ -30,7 +30,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dazaffino/mcp-server-yubikey"
+    "url": "git+https://github.com/dazaffino/mcp-server-yubikey.git"
   },
   "homepage": "https://github.com/dazaffino/mcp-server-yubikey#readme",
   "engines": {
