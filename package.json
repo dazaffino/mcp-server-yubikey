@@ -1,0 +1,47 @@
+{
+  "name": "@ztechlab/mcp-server-yubikey",
+  "version": "1.0.0",
+  "description": "MCP server that exposes YubiKey management tools to AI agents via the ykman CLI.",
+  "type": "module",
+  "bin": {
+    "mcp-server-yubikey": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "yubikey",
+    "ykman",
+    "fido2",
+    "piv",
+    "openpgp",
+    "otp",
+    "security",
+    "hardware-security-key",
+    "model-context-protocol"
+  ],
+  "author": "Dan Zaffino",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dazaffino/mcp-server-yubikey"
+  },
+  "homepage": "https://github.com/dazaffino/mcp-server-yubikey#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "typescript": "^6.0.3"
+  }
+}
